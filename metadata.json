@@ -1,0 +1,8 @@
+{
+  "name": "GATE Prep Pro - MCP Platform",
+  "description": "A professional, scalable GATE examination preparation platform with role-based access, live exam tracking, and advanced student analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
